@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 441｜Dot-Eyed Colour Band: keeps the photo on top and turns its subject and a typical object into round dot-eyed characters on a high-key pale ground, even black monoline and hard-edge flat fills. A saturated band hides them at the bottom so only the upper bodies show; hues follow the photo, pale against high-chroma, warm against cool, the title in the band's colour. Weight rests in that band on the centre axis, head margin empty, only the band bleeding at the sides and bottom, nothing in empty areas. The title names an object, action or place, one small line and journal notes at top-left and bottom-left, any language; Chinese, when used, in simplified characters, no sentimental lines, same pen. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-441 or asks for a dot-eyed colour-band doodle from a photo.",
+  "short_description": "点眼色带：把照片主体和一件物件收成圆钝点眼角色，只让上半身探出底部色带",
+  "zh-CN": {
+    "name": "点眼色带",
+    "tagline": "把照片的主体和一件物件收成圆钝点眼角色，只让上半身探出底部色带。",
+    "look": "上半留着原照片的真实摄影风貌，人、物件、光线和现场都在，不在这里加字。下半把照片里的主体和一件典型物件收成圆钝点眼的憨趣角色，用等粗的黑色单线勾边、硬边平涂，铺在高明度的浅色底上，色相跟着照片走。一条饱和色带从左右和下边切过，把角色挡住，只露出上半身坐在色带上；浅底和高纯度色带冷暖对比，画面沿中轴对称，重心沉在色带里，天头留空，图文和留白大致相当，只有色带出血，空白处不加任何装饰。标题居中，用色带的颜色，甜而轻快，是这组字里最大的，取照片里的具体物件、动作或地点，下面跟一行小字；左上角和左下角各有几行手账随手记，可以并排一个英文词，文字不限语种，用到中文时写简体，不写感悟，字和角色出自同一支笔。",
+    "traits": [
+      "圆钝点眼的憨趣角色",
+      "等粗黑线与硬边平涂",
+      "底部色带遮住下半身",
+      "高调浅底对高纯色带",
+      "手账随记与同色标题"
+    ],
+    "good": [
+      "主体清楚、还能带出一件物件的照片：拿花的人、草帽、一只狗、一束气球",
+      "几件同类、形状好认的东西：海边小屋、彩色房子、甜甜圈、向日葵",
+      "颜色明快、能收成圆钝角色的日常物件：椅子、杯子、相机"
+    ],
+    "poor": [
+      "东西太多、收不成几个圆钝角色的杂乱场面",
+      "想保住写实光影、材质和严肃气氛的需求，下半是硬边平涂的憨趣角色",
+      "想让角色全身露在色带外、线条粗细不齐、空白加装饰，或写成感悟的需求",
+      "想要深色低明度的底、标题换别的颜色，或中文用繁体的需求"
+    ]
+  },
+  "en": {
+    "name": "Dot-Eyed Colour Band",
+    "tagline": "Turns a photo's subject and one object into round, dot-eyed characters peeking over a colour band.",
+    "look": "The upper half keeps the photograph: the person or thing, the light and the place stay as they were, and no new words are added there. The lower half turns the subject and one typical object into round, blunt, dot-eyed characters, drawn with even black monoline outlines and hard-edge flat fills on a high-key pale ground, the hues taken from the photo. A saturated colour band cuts in from the left, the right and the lower edge, hiding the characters so only their upper bodies peek out and sit on it; the pale ground and the high-chroma band contrast warm against cool, the picture balances on the centre axis with its weight in the band, the head margin stays empty, lettering and image are about equal to the empty space, only the band bleeds, and the blanks get no decoration. The title sits in the centre in the band's colour, sweet and bouncy, and is the largest lettering, naming a specific object, action or place in the photo, with one small line under it; a few journal notes sit at the top-left and bottom-left, an English word may sit beside them, any language is fine, Chinese when used is simplified, there are no sentimental lines, and the words are drawn with the same pen as the characters.",
+    "traits": [
+      "Round dot-eyed characters",
+      "Even black line and flat fills",
+      "Colour band hiding the lower body",
+      "High-key pale ground, high-chroma band",
+      "Journal notes and a matching title"
+    ],
+    "good": [
+      "A clear subject that brings one object with it: a person with flowers, a straw hat, a dog, a bunch of balloons",
+      "A few similar things with a readable shape: beach huts, a pastel courtyard, doughnuts, sunflowers",
+      "Bright everyday objects that can become round characters: chairs, a cup, a camera"
+    ],
+    "poor": [
+      "A cluttered scene with too many unrelated things to become a few round characters",
+      "A request to keep realistic light, material and a serious mood, since the lower half is flat cute characters",
+      "A request for the whole body clear of the band, uneven line weight, decoration in the blanks, or sentimental writing",
+      "A request for a dark low-key ground, a title in some other colour, or Chinese in traditional characters"
+    ]
+  },
+  "ja": {
+    "name": "点目の色帯",
+    "tagline": "写真の主体と典型的な物を、丸い点目のキャラクターにして、色帯から上半身だけ出します。",
+    "look": "上半分は元の写真のまま、人物や物、光と現場を残し、新しい文字は加えません。下半分では主体と典型的な物を、丸く点目の愛らしいキャラクターにまとめ、太さの揃った黒い単線と硬い平塗りで高明度の淡い地に描き、色相は写真に合わせます。飽和した色帯が左右と下辺から横切り、キャラクターを隠して上半身だけを色帯の上に座らせ、淡い地と高彩度の色帯を寒暖で強く対比させ、中軸で釣り合わせ、重心を色帯へ沈め、上の余白を空け、文字と絵を余白とほぼ同じだけにし、端から外へ出るのは色帯だけで、空白に飾りは足しません。題は中央、色帯と同じ色で甘く軽く、文字のなかでいちばん大きく、写真の具体的な物か動作か場所から取り、下に短い添え書きを置き、左上と左下に手帖のような書き込みを数行並べ、英単語を添えてもよく、言語は自由で、中国語を使うときは簡体字にし、感想は書かず、字はキャラクターと同じペンで描きます。",
+    "traits": [
+      "丸い点目のキャラクター",
+      "均一な黒の単線と硬い平塗り",
+      "下半身を隠す飽和の色帯",
+      "高明度の淡い地と高彩度の色帯",
+      "手帖の書き込みと同色の題"
+    ],
+    "good": [
+      "主体がはっきりして、物が一つ添う写真：花を持つ人、麦わら帽子、犬、風船の束",
+      "形の読みやすい同類が数点：海辺の小屋、淡い中庭、ドーナツ、ひまわり",
+      "丸いキャラクターにしやすい明るい日用品：椅子、カップ、カメラ"
+    ],
+    "poor": [
+      "関係のないものが多すぎて、丸いキャラクター数体にまとまらない雑然とした場面",
+      "写実的な光や材質、まじめな空気を残したい場合。下半分は平塗りの愛らしいキャラクターです",
+      "色帯の外に全身を出したい、線の太さを変えたい、空白に飾りを足したい、感想を書きたい場合",
+      "暗く低い地、題を別の色にしたい、中国語を繁体字にしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "점눈 색띠",
+    "tagline": "사진 속 주체와 전형적인 물건을 둥근 점눈 캐릭터로 바꿔, 색띠 위로 상반신만 내밉니다.",
+    "look": "위쪽은 원래 사진 그대로라서 사람과 물건, 빛과 현장이 남고, 새 글자는 넣지 않습니다. 아래쪽은 주체와 곁의 전형적인 물건을 둥글고 점눈인 귀여운 캐릭터로 줄여, 굵기가 고른 검은 단선과 경계가 단단한 평칠로 밝고 옅은 바닥에 그리며 색상은 사진을 따릅니다. 채도 높은 색띠가 왼쪽, 오른쪽, 아래에서 화면을 가로질러 캐릭터를 가리고 상반신만 색띠 위에 앉히며, 옅은 바닥과 높은 채도의 색띠가 차갑고 따뜻하게 대비되고, 가운데 축으로 균형을 잡고 무게는 색띠에 실리며, 위는 비우고 글과 그림은 빈칸과 비슷하고, 밖으로 나가는 것은 색띠뿐이며 빈칸에 장식은 없습니다. 제목은 가운데에서 색띠와 같은 색으로 달콤하고 경쾌하며 글 중 가장 크고, 사진 속 구체적인 물건이나 동작이나 장소에서 오며, 아래에 짧은 글, 왼쪽 위와 왼쪽 아래에 수첩처럼 적은 몇 줄이 있고, 영어 단어를 나란히 적어도 되며, 언어는 자유이고 중국어를 쓸 때는 간체로 하며, 감상은 쓰지 않고 글자는 캐릭터와 같은 펜으로 그립니다.",
+    "traits": [
+      "둥근 점눈의 귀여운 캐릭터",
+      "고른 검은 단선과 단단한 평칠",
+      "하반신을 가리는 채도 높은 색띠",
+      "밝고 옅은 바닥과 높은 채도의 색띠",
+      "수첩 메모와 같은 색 제목"
+    ],
+    "good": [
+      "주체가 분명하고 물건이 하나 따르는 사진: 꽃을 든 사람, 밀짚모자, 개, 풍선 다발",
+      "형태가 읽히는 같은 종류 몇 개: 해변 오두막, 옅은 마당, 도넛, 해바라기",
+      "둥근 캐릭터로 모이기 좋은 밝은 일상 물건: 의자, 컵, 카메라"
+    ],
+    "poor": [
+      "서로 다른 것이 너무 많아 둥근 캐릭터 몇으로 줄지 않는 어수선한 장면",
+      "사실적인 빛과 재질, 진지한 분위기를 남기고 싶은 경우. 아래쪽은 평칠의 귀여운 캐릭터입니다",
+      "색띠 밖에 온몸을 내거나, 선 굵기를 바꾸거나, 빈칸에 장식을 넣거나, 감상을 쓰고 싶은 경우",
+      "어둡고 낮은 바닥, 제목을 다른 색으로, 중국어를 번체로 하고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "شريط العيون النقطية",
+    "tagline": "يحوّل عنصر الصورة وشيئاً ملازماً له إلى شخصيات مستديرة بعيون نقطية، يطلّ نصفها الأعلى من شريط مشبع.",
+    "look": "يبقى النصف العلوي صورة حقيقية: الشخص أو الشيء والضوء والمكان كما هما، بلا كلمات جديدة. يحوّل النصف السفلي العنصر وشيئاً ملازماً له إلى شخصيات مستديرة لطيفة بعيون نقطية، بخط أسود واحد متساوي الثخانة وتلوين مسطح حاد الحافة، على أرضية فاتحة عالية الإضاءة، وتتبع الألوان الصورة. يقطع شريط مشبع العرض من اليسار واليمين والحافة السفلى فيحجب الشخصيات ولا يظهر إلا نصفها الأعلى جالساً عليه، وتتقابل الأرضية الفاتحة والشريط العالي التشبع بين دافئ وبارد، والميزان على المحور الأوسط والثقل في الشريط، والهامش العلوي فارغ، والكتابة والصورة تقاربان الفراغ، ولا يتجاوز الحافة غير الشريط، والفراغ بلا زخرفة. يأتي العنوان في الوسط بلون الشريط، حلواً وخفيفاً، وهو أكبر الكتابة، مأخوذاً من شيء أو حركة أو مكان في الصورة، وتحته سطر قصير، وفي الزاويتين اليسرى العليا واليسرى السفلى أسطر قصيرة كدفتر يوميات، ويجوز أن تجاورها كلمة إنجليزية، وبأي لغة، والصينية إن استُعملت فبالأحرف المبسطة، بلا عبارات وجدانية، والكلمات مرسومة بالقلم نفسه.",
+    "traits": [
+      "شخصيات مستديرة بعيون نقطية",
+      "خط أسود متساوٍ وتلوين مسطح",
+      "شريط مشبع يحجب النصف الأسفل",
+      "أرضية فاتحة عالية الإضاءة وشريط عالي التشبع",
+      "ملاحظات دفتر وعنوان بلون الشريط"
+    ],
+    "good": [
+      "عنصر واضح ومعه شيء واحد: شخص مع زهور، قبعة قش، كلب، حزمة بالونات",
+      "بضعة أشياء متشابهة واضحة الشكل: أكواخ شاطئ، فناء فاتح، كعكات، دوّار شمس",
+      "أشياء يومية زاهية يمكن أن تصير شخصيات مستديرة: كراسٍ، فنجان، كاميرا"
+    ],
+    "poor": [
+      "مشهد مزدحم بأشياء كثيرة لا تُختزل إلى بضع شخصيات مستديرة",
+      "طلب الإبقاء على الضوء الواقعي والمادة والمزاج الجاد، فالنصف السفلي شخصيات مسطحة لطيفة",
+      "طلب جسد كامل خارج الشريط، أو خط متفاوت، أو زخرفة في الفراغ، أو عبارات وجدانية",
+      "طلب أرضية داكنة منخفضة الإضاءة، أو عنوان بلون آخر، أو صينية بالأحرف التقليدية"
+    ]
+  }
+}
